@@ -1,0 +1,9 @@
+Module Logic
+LoginLogic 1.0 LoginLogic.qml
+ProcessLogic 1.0 ProcessLogic.qml
+ProcessTableLogic 1.0 ProcessTableLogic.qml
+PCRLogic 1.0 PCRLogic.qml
+MqttLogic 1.0 MqttLogic.qml
+TableLogic 1.0 TableLogic.qml
+
+

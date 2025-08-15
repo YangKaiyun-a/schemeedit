@@ -1,0 +1,15 @@
+Module HcsciStyle
+import QtQuick.Controls.Material 2.15
+singleton Constants 1.0 Constants.qml
+TextBox 1.0 TextBox.qml
+CusButton 1.0 CusButton.qml
+CusRoundButton 1.0 CusRoundButton.qml
+CusDialog 1.0 CusDialog.qml
+CusComboBox 1.0 CusComboBox.qml
+CusTableView 1.0 CusTableView.qml
+CusCheckBox 1.0 CusCheckBox.qml
+DataTableView 1.0 DataTableView.qml
+TextForm 1.0 TextForm.qml
+CusHanleLine 1.0 CusHanleLine.qml
+CusxClickIconText 1.0 CusxClickIconText.qml
+CusContentView 1.0 CusContentView.qml

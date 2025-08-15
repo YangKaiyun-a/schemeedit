@@ -1,0 +1,19 @@
+cmake_minimum_required(VERSION 3.14)
+
+project(test LANGUAGES CXX)
+
+set(CMAKE_CXX_STANDARD 17)
+
+file(GLOB_RECURSE Test_src "./*.cpp" "./*.h")
+
+add_library(${PROJECT_NAME} STATIC
+  ${Test_src}
+)
+target_link_libraries(${PROJECT_NAME}
+    Qt${QT_VERSION_MAJOR}::Core
+    Qt${QT_VERSION_MAJOR}::Core5Compat
+    data
+    logic
+    utils
+)
+
